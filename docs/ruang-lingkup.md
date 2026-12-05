@@ -12,3 +12,7 @@
 - Pembayaran online melalui integrasi payment gateway.
 
 Pencatatan metode pembayaran tunai atau QRIS tetap termasuk dalam proyek.
+
+## Alasan Pengecualian Fitur
+
+Layanan pengantaran makanan belum termasuk dalam versi pertama karena membutuhkan pengaturan petugas pengantar, lokasi tujuan, dan biaya pengiriman. Pengembangan awal difokuskan pada pemesanan dengan pengambilan langsung di stan.
